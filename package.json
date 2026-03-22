@@ -8,10 +8,17 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
+    "scrape": "tsx scripts/scrape.ts",
     "preview": "astro preview",
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^6.0.8"
+    "astro": "^6.0.8",
+    "master-ball-js": "^0.1.2"
+  },
+  "devDependencies": {
+    "@astrojs/ts-plugin": "^1.10.7",
+    "@types/node": "^25.5.0",
+    "tsx": "^4.21.0"
   }
 }
